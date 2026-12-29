@@ -1,27 +1,26 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>JADWAL TEMPEL PT. Sri Intan Toki Industri</title>
+  <title>JADWAL TEMPEL | PT. Sri Intan Toki Industri</title>
 
-  <!-- SEO -->
-  <meta name="description" content="JADWAL TEMPEL  PT. Sri Intan Toki Industri.">
+  <meta name="description"
+    content="Aplikasi Jadwal Tempel PT. Sri Intan Toki Industri.">
 
-  <!-- OPEN GRAPH - WHATSAPP PREVIEW -->
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="JADWAL TEMPEL PT. Sri Intan Toki Industri">
-  <meta property="og:description" content="JADWAL TEMPEL PT. Sri Intan Toki Industri">
-  <meta property="og:image" content="https://script.google.com/macros/s/AKfycbx2PD39gf2wn3HXEv19iC2-p3xWgk4tCO7GysDZ8VaFvLIq2OxCa_J9xKZBWeGNuQVx/exec">
-  <meta property="og:url" content="https://script.google.com/macros/s/AKfycbx2PD39gf2wn3HXEv19iC2-p3xWgk4tCO7GysDZ8VaFvLIq2OxCa_J9xKZBWeGNuQVx/exec">
-  <meta property="og:site_name" content="JADWAL TEMPEL PT. Sri Intan Toki Industri">
+  <meta property="og:title"
+    content="JADWAL TEMPEL PT. Sri Intan Toki Industri">
+  <meta property="og:description"
+    content="Sistem Informasi Jadwal Tempel Produksi.">
 
-  <!-- TWITTER CARD -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="JADWAL TEMPEL PT. Sri Intan Toki Industri">
-  <meta name="twitter:description" content="JADWAL TEMPEL PT. Sri Intan Toki Industri">
-  <meta name="twitter:image" content="https://script.google.com/macros/s/AKfycbx2PD39gf2wn3HXEv19iC2-p3xWgk4tCO7GysDZ8VaFvLIq2OxCa_J9xKZBWeGNuQVx/exec">
+  <!-- Ganti dengan URL gambar preview langsung -->
+  <meta property="og:image" content="preview.jpg">
 
   <style>
     * {
@@ -34,22 +33,68 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
+      background: #ffffff;
+      font-family: Arial, sans-serif;
+    }
+
+    #app {
+      width: 100%;
+      height: 100%;
+      position: relative;
     }
 
     iframe {
+      display: block;
       width: 100%;
       height: 100%;
-      border: 0;
-      display: block;
+      border: none;
+      background: #fff;
+    }
+
+    .loading {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 14px;
+      background: #fff;
+      color: #555;
+      z-index: 2;
+      transition: opacity .3s;
+    }
+
+    .spinner {
+      width: 35px;
+      height: 35px;
+      border: 4px solid #e5e7eb;
+      border-top-color: #198754;
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
     }
   </style>
 </head>
 
 <body>
-  <iframe
-    src="https://script.google.com/macros/s/AKfycbx2PD39gf2wn3HXEv19iC2-p3xWgk4tCO7GysDZ8VaFvLIq2OxCa_J9xKZBWeGNuQVx/exec"
-    title="JADWAL TEMPEL PT. Sri Intan Toki Industri"
-    allow="fullscreen">
-  </iframe>
+  <main id="app">
+
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <div>Memuat Jadwal Tempel...</div>
+    </div>
+
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbx2PD39gf2wn3HXEv19iC2-p3xWgk4tCO7GysDZ8VaFvLIq2OxCa_J9xKZBWeGNuQVx/exec"
+      title="Jadwal Tempel PT. Sri Intan Toki Industri"
+      allow="fullscreen"
+      onload="document.getElementById('loading').style.display='none'">
+    </iframe>
+
+  </main>
 </body>
 </html>
